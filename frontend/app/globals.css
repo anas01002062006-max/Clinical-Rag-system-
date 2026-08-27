@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 248 250 253;
+  --bg-elevated: 255 255 255;
+  --fg: 15 23 42;
+  --fg-muted: 100 116 139;
+  --border: 226 232 240;
+  --glass: 255 255 255;
+}
+
+.dark {
+  --bg: 8 12 20;
+  --bg-elevated: 15 20 31;
+  --fg: 226 232 240;
+  --fg-muted: 148 163 184;
+  --border: 30 41 59;
+  --glass: 15 20 31;
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.glass-panel {
+  background-color: rgb(var(--glass) / 0.72);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  border: 1px solid rgb(var(--border) / 0.8);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: rgb(var(--fg-muted) / 0.3);
+  border-radius: 999px;
+}
+
+::selection {
+  background-color: rgb(47 95 224 / 0.25);
+}

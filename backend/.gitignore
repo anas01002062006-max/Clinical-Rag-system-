@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/uploads/*
+data/chroma/*
+data/history.json
+data/documents.json
+data/huggingface/*
